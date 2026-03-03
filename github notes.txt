@@ -1,0 +1,60 @@
+Git and Git hub
+==================
+Git is a version control system (vcs) that tracks changes
+in code, documents and datasets.
+*It can be collaborate with multiple people, to 
+keep a history of changes amd we can roll back to 
+previous version.
+and it is used for the saving of an files.for saving ht efiles in githud
+we need to enter of commit change.
+
+
+Importance of Git and github?
+=============================
+version control
+collabration
+backup and recovery 
+branching and merging
+intergration with could 
+
+why git for data analystics
+============================
+collabratiion
+tracking data
+version control
+collabration
+backup and recovery 
+============================
+Git life cycle ?
+create a respo
+store all files and folders in repo
+commit changes
+branch
+piush or pull
+collabroate with team
+back up
+
+git>>>>>local repo
+git hub---> remote repo
+
+git init
+git status
+git add. sharing working directory to 
+stating dir
+git commit   -m "saved mesage "
+
+git remote add origin  <url>
+git push -u origin main 
+
+git log
+
+
+
+process of git hub
+=======================
+new respository (name)
+adding files to it 
+>>setting>>>main page>>branches>>pages>>all respiotory will be saved in resopritory.
+
+
+ 

@@ -1,0 +1,48 @@
+project 1:
+ 1. student engagement dashboard
+step 1: 
+data over view
+this project analysis and visulaizes students 
+engagement using the data on students demographics,
+enrollment, attendance.
+the dataset includes feilds such as 
+student id
+name
+age 
+gender
+course name
+attendance
+the primary goal is to calculate key metrics like  rentention rate, average 
+attendance counts, enrollement trends,course satisfaction 
+rate to provide insighs into students.
+ 
+
+
+step 2 :
+data cleaning
+1.handling the missing the values by filling the blanks
+and removing incompleted records in feilds 
+age,gender,attendance,percentage, rentention , status,
+statisfaction
+2. validate date formats for enrollment dates and filled 
+logical values.
+3. standardizes column names and ensured consistency in formatting 
+4.removing the duplicates and outliers to improve data quality.
+
+
+
+
+step 3: 
+EDA - exploratory data analysis
+
+
+
+step 4 : 
+Data Visualisa
+
+
+
+
+
+step 5:   
+Insight and report 
